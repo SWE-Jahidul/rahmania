@@ -1,0 +1,917 @@
+<!doctype html>
+<html lang="bn">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Golden Khejur Gur — খাঁটি, প্রাকৃতিক, সুস্বাদু</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Noto+Sans+Bengali:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans Bengali', 'Inter', system-ui, sans-serif;
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        @keyframes floatY {
+
+            0%,
+            100% {
+                transform: translateY(0)
+            }
+
+            50% {
+                transform: translateY(-12px)
+            }
+        }
+
+        .floatY {
+            animation: floatY 6s ease-in-out infinite;
+        }
+
+        .fadeUp {
+            transform: translateY(20px);
+            opacity: 0;
+            transition: all .8s ease-out;
+        }
+
+        .fadeUp.visible {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        .selected {
+            box-shadow: 0 8px 32px rgba(245, 158, 11, 0.2);
+            transform: translateY(-4px);
+            border-color: #f59e0b;
+            background: linear-gradient(135deg, rgba(245, 158, 11, 0.1), rgba(217, 119, 6, 0.05));
+        }
+
+        .hover-lift {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .hover-lift:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .border-gradient {
+            border: 2px solid transparent;
+            background: linear-gradient(white, white) padding-box,
+                linear-gradient(135deg, #f59e0b, #d97706) border-box;
+        }
+
+        .shadow-glow {
+            box-shadow: 0 20px 60px rgba(245, 158, 11, 0.15);
+        }
+
+        .bg-gradient-amber {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 25%, #fbbf24 50%, #f59e0b 75%, #d97706 100%);
+        }
+    </style>
+</head>
+
+<body class="bg-gradient-to-b from-amber-50 via-white to-amber-50 text-gray-900">
+
+    <!-- HEADER -->
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-amber-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div
+                    class="w-12 h-12 rounded-xl bg-gradient-to-br from-amber-500 to-amber-700 flex items-center justify-center text-white font-extrabold text-xl shadow-lg">
+                    র</div>
+                <div>
+                    <a href="#" class="text-2xl font-black gradient-text tracking-tight">রহমানিয়ার খেজুর গুড়</a>
+                    <div class="text-xs text-amber-700 font-medium">প্রকৃতির শুদ্ধ মিষ্টি</div>
+                </div>
+            </div>
+
+            <nav class="hidden lg:flex items-center gap-8">
+                <a href="#features" class="text-gray-700 hover:text-amber-600 font-semibold transition">বৈশিষ্ট্য</a>
+                <a href="#products" class="text-gray-700 hover:text-amber-600 font-semibold transition">পণ্য</a>
+                <a href="#gallery" class="text-gray-700 hover:text-amber-600 font-semibold transition">গ্যালারি</a>
+                <a href="#reviews" class="text-gray-700 hover:text-amber-600 font-semibold transition">রিভিউ</a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                <a href="#order"
+                    class="bg-gradient-to-r from-amber-500 to-amber-700 text-white px-5 py-2.5 rounded-xl font-semibold shadow-md hover:shadow-lg hover:scale-105 transition">অর্ডার
+                    করুন</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION WITH BEAUTIFUL IMAGES -->
+    <section class="relative overflow-hidden bg-gradient-to-br from-amber-100 to-orange-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 md:py-16 grid lg:grid-cols-2 gap-8 items-center">
+            <div class="text-center lg:text-left">
+                <div
+                    class="inline-flex items-center gap-2 bg-white/80 backdrop-blur-sm px-4 py-2 rounded-full mb-4 border border-amber-200">
+                    <span class="text-amber-600">🎯</span>
+                    <span class="font-bold text-amber-800">১০০% অর্গানিক খেজুরের রস</span>
+                </div>
+
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black leading-tight mb-4">
+                    <span class="block text-gray-900">প্রকৃতির</span>
+                    <span class="block gradient-text mt-1">স্বর্ণের মতো গুড়</span>
+                    <span class="block text-amber-800 mt-1">যশোরের খেজুর গুড়</span>
+                </h1>
+
+                <p class="text-base text-gray-700 mb-6 leading-relaxed max-w-xl">
+                    খাঁটি খেজুরের রস থেকে তৈরি, কোন ধরনের কেমিক্যাল বা ভেজাল ছাড়াই।
+                    <span class="font-semibold text-amber-700">পিঠা, পায়েস, চা বা সরাসরি</span> — সব কিছুর জন্য
+                    পারফেক্ট।
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-3 mb-6">
+                    <a href="#order"
+                        class="bg-gradient-to-r from-amber-500 to-orange-600 text-white px-6 py-3 rounded-xl font-bold text-base shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300 inline-flex items-center justify-center gap-2">
+                        <span>এখনই অর্ডার করুন</span>
+                        <span class="text-xl">→</span>
+                    </a>
+                    <a href="#products"
+                        class="bg-white border-2 border-amber-500 text-amber-600 px-6 py-3 rounded-xl font-bold text-base hover:bg-amber-50 transition-all duration-300 inline-flex items-center justify-center gap-2">
+                        <span>পণ্য দেখুন</span>
+                        <span class="text-xl">↓</span>
+                    </a>
+                </div>
+
+                <!-- Trust Badges -->
+                <div class="flex flex-wrap justify-center lg:justify-start gap-4 text-sm">
+                    <div class="flex items-center gap-2">
+                        <span class="text-green-600 text-lg">✓</span>
+                        <span class="text-gray-700">১০০% গ্যারান্টি</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Product Showcase -->
+            <div class="relative">
+                <div
+                    class="absolute -top-6 -left-6 w-64 h-64 bg-gradient-to-br from-amber-300 to-orange-300 rounded-full opacity-20 blur-3xl">
+                </div>
+                <div
+                    class="absolute -bottom-6 -right-6 w-64 h-64 bg-gradient-to-br from-amber-400 to-orange-400 rounded-full opacity-20 blur-3xl">
+                </div>
+
+                <div class="relative bg-white rounded-2xl shadow-2xl overflow-hidden border-6 border-white">
+                    <img id="heroProductImg"
+                        src="https://www.sijmabd.com/_next/image?url=https%3A%2F%2Fi.ibb.co.com%2FQ6Zw8r9%2FUntitled-design-28-300x221.png&w=828&q=75"
+                        alt="খেজুর গুড়" class="w-full h-80 object-cover transition-all duration-500">
+
+                    <div
+                        class="absolute bottom-4 left-4 bg-gradient-to-r from-amber-600 to-orange-600 text-white px-4 py-2 rounded-full font-bold shadow-lg text-sm">
+                        🔥 স্পেশাল অফার
+                    </div>
+                </div>
+
+                <!-- Thumbnail Gallery -->
+                <div class="grid grid-cols-3 gap-3 mt-4">
+                    <img onclick="setHeroImg(this.src)"
+                        src="https://www.sijmabd.com/_next/image?url=https%3A%2F%2Fi.ibb.co.com%2FQ6Zw8r9%2FUntitled-design-28-300x221.png&w=828&q=75"
+                        class="h-20 w-full object-cover rounded-lg cursor-pointer hover:scale-105 transition-all duration-300 border-3 border-amber-500 shadow-lg">
+                    <img onclick="setHeroImg(this.src)" src="https://yogsutra.com/upload-image/1701188147_65470616.webp"
+                        class="h-20 w-full object-cover rounded-lg cursor-pointer hover:scale-105 transition-all duration-300 border-3 border-white shadow-lg hover:border-amber-400">
+                    <img onclick="setHeroImg(this.src)"
+                        src="https://www.upojog.com/wp-content/uploads/2021/11/1419003127.jpg"
+                        class="h-20 w-full object-cover rounded-lg cursor-pointer hover:scale-105 transition-all duration-300 border-3 border-white shadow-lg hover:border-amber-400">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8 fadeUp">
+                <h2 class="text-3xl md:text-4xl font-black gradient-text mb-3">কেন আমাদের গুড়?</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">প্রতিটি বোতলে প্রকৃতির শুদ্ধতা ও বিশ্বস্ততা</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-2xl shadow-soft hover-lift border-gradient fadeUp">
+                    <div class="text-4xl text-amber-600 mb-4">🌿</div>
+                    <h3 class="font-bold text-xl mb-3 text-gray-900">খাঁটি ও প্রাকৃতিক</h3>
+                    <p class="text-gray-600 leading-relaxed text-sm">কোনো কেমিক্যাল বা কৃত্রিম মিশ্রণ নেই — ১০০% খেজুরের বিশুদ্ধ
+                        রস থেকে তৈরি। প্রতিটি ড্রপ প্রকৃতির উপহার।</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-soft hover-lift border-gradient fadeUp">
+                    <div class="text-4xl text-amber-600 mb-4">🧪</div>
+                    <h3 class="font-bold text-xl mb-3 text-gray-900">মান নিয়ন্ত্রিত</h3>
+                    <p class="text-gray-600 leading-relaxed text-sm">আধুনিক প্রসেসিং ইউনিটে মান পরীক্ষা ও স্ট্যান্ডার্ড অনুসরণ
+                        করে প্যাক করা হয়। প্রতিটি ব্যাচ ল্যাব টেস্টেড।</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-soft hover-lift border-gradient fadeUp">
+                    <div class="text-4xl text-amber-600 mb-4">🤝</div>
+                    <h3 class="font-bold text-xl mb-3 text-gray-900">চাষীদের সমর্থন</h3>
+                    <p class="text-gray-600 leading-relaxed text-sm">স্থানীয় চাষীদের কাছ থেকে সরাসরি সংগ্রহ করা হয় — ন্যায্য
+                        দাম নিশ্চিত করে তাদের জীবনমান উন্নয়নে সহায়তা করি।</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section id="products" class="py-12 bg-gradient-to-b from-amber-50/50 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8 fadeUp">
+                <h2 class="text-3xl md:text-4xl font-black gradient-text mb-3">আমাদের পণ্যসমূহ</h2>
+                <p class="text-lg text-gray-600">তিনটি বিশেষ ধরন — আপনার পছন্দ অনুযায়ী বেছে নিন</p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- Product Selector Panel -->
+                <div class="bg-white p-6 rounded-2xl shadow-soft border-gradient fadeUp">
+                    <h3 class="text-xl font-bold mb-4 text-gray-900">পণ্য কাস্টোমাইজ করুন</h3>
+
+                    <div class="mb-6">
+                        <h4 class="font-bold text-base mb-3 text-gray-900">ধরন নির্বাচন করুন</h4>
+                        <div class="grid grid-cols-3 gap-3">
+                            <button id="type-patali" onclick="selectType('patali')"
+                                class="type-btn p-3 rounded-lg border-2 border-amber-200 text-center hover:border-amber-500 transition-all">
+                                <div class="text-2xl mb-1">🥮</div>
+                                <div class="font-bold text-gray-900 text-sm">পাতালি</div>
+                                <div class="text-xs text-gray-600 mt-1">ঘন ও নরম</div>
+                            </button>
+
+                            <button id="type-dana" onclick="selectType('dana')"
+                                class="type-btn p-3 rounded-lg border-2 border-amber-200 text-center hover:border-amber-500 transition-all">
+                                <div class="text-2xl mb-1">🍯</div>
+                                <div class="font-bold text-gray-900 text-sm">দানা</div>
+                                <div class="text-xs text-gray-600 mt-1">খসখসে টেক্সচার</div>
+                            </button>
+
+                            <button id="type-liquid" onclick="selectType('liquid')"
+                                class="type-btn p-3 rounded-lg border-2 border-amber-200 text-center hover:border-amber-500 transition-all">
+                                <div class="text-2xl mb-1">🥤</div>
+                                <div class="font-bold text-gray-900 text-sm">লিকুইড</div>
+                                <div class="text-xs text-gray-600 mt-1">তরল আকার</div>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="mb-6">
+                        <h4 class="font-bold text-base mb-3 text-gray-900">প্যাক সাইজ</h4>
+                        <div class="grid grid-cols-3 gap-3">
+                            <button id="w-250" onclick="selectWeight(250)"
+                                class="weight-btn p-3 rounded-lg border-2 border-amber-200 text-center hover:border-amber-500 transition-all">
+                                <div class="font-bold text-gray-900 text-sm">২৫০ গ্রাম</div>
+                                <div class="text-amber-600 font-bold mt-1 text-sm" id="price-250">৳ ১২০</div>
+                                <div class="text-xs text-gray-500 mt-1">১-২ ব্যক্তির জন্য</div>
+                            </button>
+
+                            <button id="w-500" onclick="selectWeight(500)"
+                                class="weight-btn p-3 rounded-lg border-2 border-amber-200 text-center hover:border-amber-500 transition-all">
+                                <div class="font-bold text-gray-900 text-sm">৫০০ গ্রাম</div>
+                                <div class="text-amber-600 font-bold mt-1 text-sm" id="price-500">৳ ২২০</div>
+                                <div class="text-xs text-gray-500 mt-1">সেরা মানি-ভ্যালু</div>
+                            </button>
+
+                            <button id="w-1000" onclick="selectWeight(1000)"
+                                class="weight-btn p-3 rounded-lg border-2 border-amber-200 text-center hover:border-amber-500 transition-all">
+                                <div class="font-bold text-gray-900 text-sm">১ কেজি</div>
+                                <div class="text-amber-600 font-bold mt-1 text-sm" id="price-1000">৳ ৪২০</div>
+                                <div class="text-xs text-gray-500 mt-1">পারিবারিক প্যাক</div>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="mb-6">
+                        <h4 class="font-bold text-base mb-3 text-gray-900">পরিমাণ</h4>
+                        <div class="flex items-center justify-between bg-amber-50 p-3 rounded-lg">
+                            <button onclick="changeQty(-1)"
+                                class="w-10 h-10 bg-white rounded-full text-xl font-bold shadow hover:shadow-md transition">
+                                −
+                            </button>
+                            <div class="text-center">
+                                <div id="qty" class="text-3xl font-black text-gray-900">১</div>
+                                <div class="text-xs text-gray-600">পিস</div>
+                            </div>
+                            <button onclick="changeQty(1)"
+                                class="w-10 h-10 bg-white rounded-full text-xl font-bold shadow hover:shadow-md transition">
+                                +
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Total Price -->
+                    <div class="mb-6 p-4 bg-gradient-to-r from-amber-100 to-orange-100 rounded-xl">
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <div class="text-gray-600 text-sm">মোট মূল্য</div>
+                                <div class="text-3xl font-black text-gray-900" id="totalPrice">৳ ২২০</div>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-green-600 font-bold text-sm">✅ ফ্রি ডেলিভারি</div>
+                                <div class="text-xs text-gray-600">২-৩ কার্যদিবসে</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="flex flex-col sm:flex-row gap-3">
+                        <button onclick="addToCart()"
+                            class="flex-1 bg-gradient-to-r from-amber-500 to-amber-700 text-white py-3 rounded-lg font-bold text-base shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
+                            <div class="flex items-center justify-center gap-2">
+                                <span>🛒 কার্টে যোগ করুন</span>
+                            </div>
+                        </button>
+
+                        <a href="https://wa.me/8801XXXXXXXXX?text=আমি%20যশোরের%20খেজুর%20গুড়%20অর্ডার%20করতে%20চাই"
+                            target="_blank"
+                            class="flex-1 bg-white border-2 border-green-500 text-green-600 py-3 rounded-lg font-bold text-base hover:bg-green-50 transition-all duration-300 flex items-center justify-center gap-2">
+                            <span>💬 WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Order Form -->
+                <div class="bg-white p-6 rounded-2xl shadow-2xl border-gradient fadeUp">
+                    <h3 class="text-xl font-bold mb-4 text-gray-900">অর্ডার ফর্ম</h3>
+                    <form id="orderForm" onsubmit="submitOrder(event)" class="space-y-4">
+                        <div>
+                            <label class="block text-gray-700 mb-1 font-semibold text-sm">আপনার নাম *</label>
+                            <input required name="name" placeholder="আপনার পূর্ণ নাম"
+                                class="w-full p-3 border-2 border-gray-200 rounded-lg focus:border-amber-500 focus:ring-2 focus:ring-amber-200 transition text-sm">
+                        </div>
+
+                        <div>
+                            <label class="block text-gray-700 mb-1 font-semibold text-sm">মোবাইল নম্বর *</label>
+                            <input required name="phone" placeholder="+৮৮০ ১XXXXXXXXX"
+                                class="w-full p-3 border-2 border-gray-200 rounded-lg focus:border-amber-500 focus:ring-2 focus:ring-amber-200 transition text-sm">
+                        </div>
+
+                        <div>
+                            <label class="block text-gray-700 mb-1 font-semibold text-sm">ডেলিভারি ঠিকানা *</label>
+                            <textarea name="address" rows="2" placeholder="বিস্তারিত ঠিকানা সহ জেলা ও উপজেলা"
+                                class="w-full p-3 border-2 border-gray-200 rounded-lg focus:border-amber-500 focus:ring-2 focus:ring-amber-200 transition text-sm"></textarea>
+                        </div>
+
+                        <div>
+                            <label class="block text-gray-700 mb-1 font-semibold text-sm">অর্ডার বিবরণ</label>
+                            <div class="p-3 bg-amber-50 rounded-lg">
+                                <div class="font-bold text-gray-900 mb-1 text-sm">আপনার নির্বাচিত পণ্য:</div>
+                                <div class="text-amber-700 font-bold text-sm" id="orderSummary">পাতালি গুড় (৫০০g × ১ পিস)</div>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row gap-3">
+                            <button type="submit"
+                                class="flex-1 bg-gradient-to-r from-amber-500 to-amber-700 text-white py-3 rounded-lg font-bold text-base shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
+                                <div class="flex items-center justify-center gap-2">
+                                    <span>✅ অর্ডার কনফার্ম করুন</span>
+                                </div>
+                            </button>
+
+                            <button type="button" onclick="startWhatsApp()"
+                                class="flex-1 bg-white border-2 border-green-500 text-green-600 py-3 rounded-lg font-bold text-base hover:bg-green-50 transition-all duration-300">
+                                <div class="flex items-center justify-center gap-2">
+                                    <span>💬 WhatsApp এ অর্ডার</span>
+                                </div>
+                            </button>
+                        </div>
+                    </form>
+
+                    <div id="formMsg" class="mt-4 p-3 bg-green-100 text-green-800 rounded-lg hidden">
+                        <div class="flex items-center gap-2">
+                            <span class="text-xl">✅</span>
+                            <div>
+                                <div class="font-bold text-sm">ধন্যবাদ! আপনার অর্ডার গ্রহণ করা হয়েছে</div>
+                                <div class="text-xs">আমরা শীঘ্রই আপনার সাথে যোগাযোগ করব</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8 fadeUp">
+                <h2 class="text-3xl md:text-4xl font-black gradient-text mb-3">আমাদের প্রক্রিয়া</h2>
+                <p class="text-lg text-gray-600">প্রকৃতি থেকে আপনার টেবিল পর্যন্ত — সম্পূর্ণ স্বচ্ছ প্রক্রিয়া</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="group relative overflow-hidden rounded-xl shadow-lg hover-lift">
+                    <img src="https://mangohut.com.bd/wp-content/uploads/2024/10/414353029_854374703358126_863789048610177446_n.jpg"
+                        alt="খেজুর সংগ্রহ"
+                        class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+                        <div class="text-2xl text-white mb-1">🌴</div>
+                        <h3 class="text-lg font-bold text-white">খেজুর সংগ্রহ</h3>
+                        <p class="text-amber-100 text-sm">প্রাকৃতিক খেজুর সংগ্রহ</p>
+                    </div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-xl shadow-lg hover-lift">
+                    <img src="https://mangohut.com.bd/wp-content/uploads/2024/10/414353029_854374703358126_863789048610177446_n.jpg"
+                        alt="রস সংগ্রহ"
+                        class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+                        <div class="text-2xl text-white mb-1">🍯</div>
+                        <h3 class="text-lg font-bold text-white">রস সংগ্রহ</h3>
+                        <p class="text-amber-100 text-sm">শুদ্ধ রস সংগ্রহ প্রক্রিয়া</p>
+                    </div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-xl shadow-lg hover-lift">
+                    <img src="https://mangohut.com.bd/wp-content/uploads/2024/10/414353029_854374703358126_863789048610177446_n.jpg"
+                        alt="গুর প্রস্তুত"
+                        class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+                        <div class="text-2xl text-white mb-1">🔥</div>
+                        <h3 class="text-lg font-bold text-white">গুর প্রস্তুত</h3>
+                        <p class="text-amber-100 text-sm">পরিচ্ছন্ন প্রক্রিয়াকরণ</p>
+                    </div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-xl shadow-lg hover-lift">
+                    <img src="https://mangohut.com.bd/wp-content/uploads/2024/10/414353029_854374703358126_863789048610177446_n.jpg"
+                        alt="প্যাকেজিং"
+                        class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+                        <div class="text-2xl text-white mb-1">📦</div>
+                        <h3 class="text-lg font-bold text-white">প্যাকেজিং</h3>
+                        <p class="text-amber-100 text-sm">হাইজিনিক প্যাকেজিং</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section id="reviews" class="py-12 bg-gradient-to-b from-amber-50/50 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8 fadeUp">
+                <h2 class="text-3xl md:text-4xl font-black gradient-text mb-3">গ্রাহকদের মন্তব্য</h2>
+                <div class="flex justify-center items-center gap-3">
+                    <div class="flex text-yellow-400 text-2xl">★★★★★</div>
+                    <span class="text-xl text-gray-700 font-bold">৪.৯/৫ • ১,২৫০+ রিভিউ</span>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-2xl shadow-soft hover-lift border-gradient fadeUp">
+                    <div class="flex text-yellow-400 text-xl mb-3">★★★★★</div>
+                    <blockquote class="text-gray-700 italic text-base mb-4 leading-relaxed">
+                        "অসাধারণ সুবাস এবং মোলায়েম — চা-রাতে পারফেক্ট। ডেলিভারিও খুব দ্রুত ছিল।"
+                    </blockquote>
+                    <div class="flex items-center gap-3">
+                        <div
+                            class="w-12 h-12 bg-gradient-to-br from-amber-400 to-orange-500 rounded-full flex items-center justify-center text-white font-bold">
+                            মো
+                        </div>
+                        <div>
+                            <div class="font-bold text-gray-900">মোস্তাফিজুর রহমান</div>
+                            <div class="text-amber-600 font-medium text-sm">ঢাকা</div>
+                            <div class="text-xs text-gray-500">২ দিন আগে ক্রয় করেছেন</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-soft hover-lift border-gradient fadeUp">
+                    <div class="flex text-yellow-400 text-xl mb-3">★★★★★</div>
+                    <blockquote class="text-gray-700 italic text-base mb-4 leading-relaxed">
+                        "পিঠা বানানোর জন্য একদম উপযুক্ত। স্বাদ আসলেই প্রাকৃতিক। আবারও অর্ডার করবো নিশ্চয়।"
+                    </blockquote>
+                    <div class="flex items-center gap-3">
+                        <div
+                            class="w-12 h-12 bg-gradient-to-br from-orange-400 to-red-500 rounded-full flex items-center justify-center text-white font-bold">
+                            শা
+                        </div>
+                        <div>
+                            <div class="font-bold text-gray-900">শান্তিনাথ দে</div>
+                            <div class="text-amber-600 font-medium text-sm">রংপুর</div>
+                            <div class="text-xs text-gray-500">১ সপ্তাহ আগে ক্রয় করেছেন</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-soft hover-lift border-gradient fadeUp">
+                    <div class="flex text-yellow-400 text-xl mb-3">★★★★★</div>
+                    <blockquote class="text-gray-700 italic text-base mb-4 leading-relaxed">
+                        "গুণগত মান অতুলনীয় — অন্যান্য ব্র্যান্ডের চেয়ে অনেক ভালো। পরিবারের সবাই পছন্দ করেছে।"
+                    </blockquote>
+                    <div class="flex items-center gap-3">
+                        <div
+                            class="w-12 h-12 bg-gradient-to-br from-green-400 to-emerald-500 rounded-full flex items-center justify-center text-white font-bold">
+                            মম
+                        </div>
+                        <div>
+                            <div class="font-bold text-gray-900">মমতা আক্তার</div>
+                            <div class="text-amber-600 font-medium text-sm">চট্টগ্রাম</div>
+                            <div class="text-xs text-gray-500">৩ দিন আগে ক্রয় করেছেন</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT / ORDER -->
+    <section id="order" class="py-12 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-8">
+                <div class="fadeUp">
+                    <h3 class="text-3xl font-black gradient-text mb-4">সরাসরি অর্ডার করুন</h3>
+                    <p class="text-base text-gray-700 mb-6 leading-relaxed">
+                        আপনার নাম, ফোন নম্বর এবং ঠিকানা দিন — আমরা ২৪ ঘণ্টার মধ্যে আপনার সাথে যোগাযোগ করবো।
+                        দেশের যেকোনো প্রান্তে ডেলিভারি করি।
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-3 p-4 bg-white rounded-xl shadow-soft border-gradient">
+                            <div class="text-2xl text-amber-600">📞</div>
+                            <div>
+                                <div class="font-bold text-gray-900 text-sm">কল করুন</div>
+                                <a href="tel:+88017XXXXXXXX" class="text-amber-700 font-bold">01685588176</a>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 bg-white rounded-xl shadow-soft border-gradient">
+                            <div class="text-2xl text-amber-600">📱</div>
+                            <div>
+                                <div class="font-bold text-gray-900 text-sm">হোয়াটসঅ্যাপ</div>
+                                <div class="text-amber-700 font-bold">01685588176</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="space-y-6">
+                    <div class="bg-white rounded-xl shadow-soft overflow-hidden border-gradient fadeUp">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-3">
+                                <div>
+                                    <h3 id="productTitle" class="text-2xl font-black text-gray-900 mb-1">পাতালি গুড়
+                                    </h3>
+                                    <div class="flex items-center gap-1">
+                                        <span class="text-amber-600 font-bold text-sm">⭐ ৪.৯/৫ রেটিং</span>
+                                        <span class="text-gray-400">•</span>
+                                        <span class="text-green-600 font-bold text-sm">✅ ৫০০+ সেল্ড</span>
+                                    </div>
+                                </div>
+                                <div
+                                    class="bg-gradient-to-r from-amber-500 to-orange-500 text-white px-3 py-1 rounded-full font-bold text-sm">
+                                    জনপ্রিয়
+                                </div>
+                            </div>
+
+                            <p id="productDesc" class="text-gray-700 text-base mb-4 leading-relaxed">
+                                পাতালি গুড় ঘন, নরম এবং সুগন্ধি। পিঠা, পায়েস এবং মিষ্টি জাতীয় খাবারের জন্য আদর্শ।
+                                সরাসরি খাওয়াও যায় মিষ্টি স্বাদের জন্য।
+                            </p>
+
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="p-3 bg-amber-50 rounded-lg">
+                                    <div class="font-bold text-gray-900 mb-1 text-sm">ব্যবহার</div>
+                                    <div class="text-gray-700 text-sm">পিঠা, পায়েস, মিষ্টি, সরাসরি</div>
+                                </div>
+                                <div class="p-3 bg-amber-50 rounded-lg">
+                                    <div class="font-bold text-gray-900 mb-1 text-sm">শেল্ফ লাইফ</div>
+                                    <div class="text-gray-700 text-sm">৬ মাস</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-8 bg-gradient-to-r from-amber-900 to-orange-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-6 mb-6">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div
+                            class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center font-bold">
+                            গ</div>
+                        <div>
+                            <div class="text-xl font-black">যশোরের খেজুর গুড়</div>
+                            <div class="text-amber-200 text-xs">প্রকৃতির শুদ্ধ উপহার</div>
+                        </div>
+                    </div>
+                    <p class="text-amber-100 text-sm mb-4">
+                        ১০০% খাঁটি খেজুরের রস থেকে তৈরি, প্রকৃতির দেওয়া মিষ্টি স্বাদ এখন আপনার দোরগোড়ায়।
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-bold mb-4 text-sm">দ্রুত লিংক</h4>
+                    <div class="space-y-2">
+                        <a href="#features" class="block text-amber-200 hover:text-white transition text-sm">বৈশিষ্ট্য</a>
+                        <a href="#products" class="block text-amber-200 hover:text-white transition text-sm">পণ্য</a>
+                        <a href="#gallery" class="block text-amber-200 hover:text-white transition text-sm">গ্যালারি</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-bold mb-4 text-sm">সহায়তা</h4>
+                    <div class="space-y-2">
+                        <a href="#" class="block text-amber-200 hover:text-white transition text-sm">ডেলিভারি পলিসি</a>
+                        <a href="#" class="block text-amber-200 hover:text-white transition text-sm">রিটার্ন পলিসি</a>
+                        <a href="#" class="block text-amber-200 hover:text-white transition text-sm">প্রাইভেসি পলিসি</a>
+                        <a href="#" class="block text-amber-200 hover:text-white transition text-sm">FAQ</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-bold mb-4 text-sm">যোগাযোগ</h4>
+                    <div class="space-y-3">
+                        <div class="flex items-center gap-2">
+                            <span class="text-lg">📍</span>
+                            <span class="text-amber-200 text-sm">ঢাকা, বাংলাদেশ</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-lg">📞</span>
+                            <span class="text-amber-200 text-sm">01685588176</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-lg">📧</span>
+                            <span class="text-amber-200 text-sm">info@goldenkhejurgur.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-6 border-t border-amber-800 text-center">
+                <p class="text-amber-200 text-sm">
+                    © ২০২৫ যশোরের খেজুর গুড় • সর্বস্বত্ব সংরক্ষিত •
+                    <a href="#" class="hover:text-white transition">প্রাইভেসি পলিসি</a> •
+                    <a href="#" class="hover:text-white transition">শর্তাবলী</a>
+                </p>
+                <p class="text-amber-300 text-xs mt-1">
+                    তৈরি হয়েছে বাংলাদেশে, বাংলাদেশের জন্য
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script>
+        // initial state
+        let productType = 'patali';
+        let selectedWeight = 500;
+        let qty = 1;
+
+        // price mapping for different types and weights
+        const priceMap = {
+            patali: {
+                perKg: 420,
+                prices: { 250: 120, 500: 220, 1000: 420 },
+                label: 'পাতালি গুড়',
+                desc: 'পাতালি গুড় ঘন, নরম এবং সুগন্ধি। পিঠা, পায়েস এবং মিষ্টি জাতীয় খাবারের জন্য আদর্শ। সরাসরি খাওয়াও যায় মিষ্টি স্বাদের জন্য।',
+                img: 'https://www.sijmabd.com/_next/image?url=https%3A%2F%2Fi.ibb.co.com%2FQ6Zw8r9%2FUntitled-design-28-300x221.png&w=828&q=75'
+            },
+            dana: {
+                perKg: 380,
+                prices: { 250: 110, 500: 200, 1000: 380 },
+                label: 'দানা গুড়',
+                desc: 'দানা গুড় খসখসে টেক্সচার নিয়ে খাদ্যে সুন্দরভাবে মিশে যায়। রান্নার জন্য উপযোগী। পিঠা ও মিষ্টান্ন তৈরির জন্য আদর্শ।',
+                img: 'https://yogsutra.com/upload-image/1701188147_65470616.webp'
+            },
+            liquid: {
+                perKg: 350,
+                prices: { 250: 100, 500: 180, 1000: 350 },
+                label: 'লিকুইড গুড়',
+                desc: 'লিকুইড গুড় সহজে মোলিন হয় না, সরাসরি চা বা স্যুপে ব্যবহার উপযোগী। ড্রেসিং এবং সস তৈরির জন্য পারফেক্ট।',
+                img: 'https://www.upojog.com/wp-content/uploads/2021/11/1419003127.jpg'
+            }
+        };
+
+        function scrollToSection(id) {
+            const el = document.getElementById(id);
+            if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        function setHeroImg(src) {
+            const img = document.getElementById('heroProductImg');
+            img.style.opacity = '0';
+            setTimeout(() => {
+                img.src = src;
+                img.style.opacity = '1';
+            }, 200);
+        }
+
+        function selectType(type) {
+            productType = type;
+            const product = priceMap[type];
+
+            // Update UI buttons
+            ['patali', 'dana', 'liquid'].forEach(t => {
+                const btn = document.getElementById('type-' + t);
+                if (btn) {
+                    if (t === type) {
+                        btn.classList.add('selected');
+                    } else {
+                        btn.classList.remove('selected');
+                    }
+                }
+            });
+
+            // Update product display
+            document.getElementById('productTitle').innerText = product.label;
+            document.getElementById('productDesc').innerText = product.desc;
+
+            // Update price displays for weights
+            [250, 500, 1000].forEach(weight => {
+                const priceElement = document.getElementById(`price-${weight}`);
+                if (priceElement) {
+                    priceElement.innerText = `৳ ${product.prices[weight]}`;
+                }
+            });
+
+            updatePriceDisplay();
+            updateOrderSummary();
+        }
+
+        function selectWeight(weight) {
+            selectedWeight = weight;
+
+            // Update UI buttons
+            [250, 500, 1000].forEach(w => {
+                const btn = document.getElementById(`w-${w}`);
+                if (btn) {
+                    if (w === weight) {
+                        btn.classList.add('selected');
+                    } else {
+                        btn.classList.remove('selected');
+                    }
+                }
+            });
+
+            updatePriceDisplay();
+            updateOrderSummary();
+        }
+
+        function changeQty(delta) {
+            qty = Math.max(1, qty + delta);
+            document.getElementById('qty').innerText = qty;
+            updatePriceDisplay();
+            updateOrderSummary();
+        }
+
+        function updatePriceDisplay() {
+            const product = priceMap[productType];
+            const unitPrice = product.prices[selectedWeight];
+            const total = unitPrice * qty;
+            document.getElementById('totalPrice').innerText = `৳ ${total}`;
+        }
+
+        function updateOrderSummary() {
+            const product = priceMap[productType];
+            const weightText = selectedWeight >= 1000 ?
+                `${selectedWeight / 1000}kg` :
+                `${selectedWeight}g`;
+            document.getElementById('orderSummary').innerText =
+                `${product.label} (${weightText} × ${qty} পিস)`;
+        }
+
+        function addToCart() {
+            const product = priceMap[productType];
+            const unitPrice = product.prices[selectedWeight];
+            const total = unitPrice * qty;
+            const weightText = selectedWeight >= 1000 ?
+                `${selectedWeight / 1000}kg` :
+                `${selectedWeight}g`;
+
+            // Show success message
+            showAlert('কার্টে যোগ করা হয়েছে!', `
+        <div class="text-left space-y-2">
+          <p><strong>পণ্য:</strong> ${product.label}</p>
+          <p><strong>ওজন:</strong> ${weightText}</p>
+          <p><strong>পরিমাণ:</strong> ${qty} পিস</p>
+          <p><strong>মোট মূল্য:</strong> ৳${total}</p>
+        </div>
+      `);
+        }
+
+        function startWhatsApp() {
+            const product = priceMap[productType];
+            const weightText = selectedWeight >= 1000 ?
+                `${selectedWeight / 1000}kg` :
+                `${selectedWeight}g`;
+            const text = encodeURIComponent(
+                `আমি যশোরের খেজুর গুড় অর্ডার করতে চাই:\n` +
+                `পণ্য: ${product.label}\n` +
+                `ওজন: ${weightText}\n` +
+                `পরিমাণ: ${qty} পিস\n` +
+                `আপনার সাথে যোগাযোগের জন্য অপেক্ষায় আছি।`
+            );
+            window.open(`https://wa.me/8801XXXXXXXXX?text=${text}`, '_blank');
+        }
+
+        function submitOrder(e) {
+            e.preventDefault();
+            const form = e.target;
+            const product = priceMap[productType];
+            const unitPrice = product.prices[selectedWeight];
+            const total = unitPrice * qty;
+
+            const data = {
+                name: form.name.value,
+                phone: form.phone.value,
+                address: form.address.value,
+                product: product.label,
+                weight: selectedWeight,
+                quantity: qty,
+                totalPrice: total,
+                timestamp: new Date().toISOString()
+            };
+
+            console.log('Order Submitted:', data);
+
+            // Show success message
+            const formMsg = document.getElementById('formMsg');
+            formMsg.classList.remove('hidden');
+            formMsg.classList.add('flex');
+
+            // Reset form after delay
+            setTimeout(() => {
+                form.reset();
+                formMsg.classList.add('hidden');
+                formMsg.classList.remove('flex');
+            }, 3000);
+        }
+
+        function showAlert(title, html) {
+            const modal = document.createElement('div');
+            modal.className = 'fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50';
+            modal.innerHTML = `
+        <div class="bg-white rounded-xl p-6 max-w-md w-full">
+          <div class="text-4xl text-green-500 mb-3">✅</div>
+          <h3 class="text-xl font-bold mb-3">${title}</h3>
+          <div class="mb-6">${html}</div>
+          <button onclick="this.closest('.fixed').remove()" 
+                  class="w-full px-4 py-3 bg-amber-600 text-white rounded-lg font-semibold">
+            ঠিক আছে
+          </button>
+        </div>
+      `;
+            document.body.appendChild(modal);
+
+            // Auto-remove after 5 seconds
+            setTimeout(() => {
+                if (document.body.contains(modal)) {
+                    modal.remove();
+                }
+            }, 5000);
+        }
+
+        // Smooth scroll for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Scroll animation observer
+        document.addEventListener('DOMContentLoaded', () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.fadeUp').forEach(el => observer.observe(el));
+        });
+
+        // Initialize
+        selectType('patali');
+        selectWeight(500);
+        updateOrderSummary();
+    </script>
+</body>
+
+</html>
